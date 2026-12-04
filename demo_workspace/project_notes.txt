@@ -1,0 +1,4 @@
+Micro-MoE Demo Checklist:
+1. Show scatter-gather dispatch speedup.
+2. Run dynamic terminal command generation.
+3. Inspect token-level MoE routing heatmap.

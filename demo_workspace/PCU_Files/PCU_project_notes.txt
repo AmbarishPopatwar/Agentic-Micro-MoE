@@ -1,0 +1,3 @@
+PCU Major Project Notes:
+- Micro-MoE uses 4 functional experts with Top-2 sparse routing.
+- Executes native terminal commands dynamically.

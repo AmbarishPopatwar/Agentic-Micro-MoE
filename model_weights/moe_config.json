@@ -1,0 +1,13 @@
+{
+  "base_model_name": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "moe_layer_indices": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23
+  ],
+  "num_experts": 4,
+  "top_k": 2
+}
